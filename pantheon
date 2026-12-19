@@ -6,10 +6,10 @@ Task-Key: pantheon
 Task-Metapackage: pantheon
 
 # apps shipped by default, in alphabetical order:
- * (maya-calendar)
  * (pantheon-files)
  * (pantheon-photos)
  * (io.elementary.appcenter)
+ * (io.elementary.calendar)
  * (io.elementary.code)
  * (io.elementary.mail)
  * (io.elementary.monitor)
